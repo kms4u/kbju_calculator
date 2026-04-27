@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Калькулятор КБЖУ | Расчет калорий для похудения и набора массы</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calorie-calculator">
+        <h2>🥗 Калькулятор КБЖУ</h2>
+        <div class="calculator-subtitle">Рассчитай свою норму калорий, белков, жиров и углеводов</div>
+
+        <div class="cc-grid">
+            <div class="cc-field">
+                <label for="cc-age">Возраст</label>
+                <input type="number" id="cc-age" min="1" placeholder="Например, 25" value="25">
+            </div>
+
+            <div class="cc-field">
+                <label for="cc-height">Рост (см)</label>
+                <input type="number" id="cc-height" min="1" placeholder="Например, 170" value="170">
+            </div>
+
+            <div class="cc-field">
+                <label for="cc-weight">Вес (кг)</label>
+                <input type="number" id="cc-weight" min="1" step="0.1" placeholder="Например, 65" value="65">
+            </div>
+
+            <div class="cc-field">
+                <label for="cc-activity">Уровень активности</label>
+                <select id="cc-activity">
+                    <option value="1.35">1️⃣ Среднеактивный образ жизни</option>
+                    <option value="1.525" selected>2️⃣ Активный образ жизни</option>
+                    <option value="1.72">3️⃣ Очень активный образ жизни</option>
+                </select>
+                <div class="cc-activity-desc" id="cc-activity-desc"></div>
+            </div>
+
+            <div class="cc-field">
+                <label for="cc-goal">Цель</label>
+                <select id="cc-goal">
+                    <option value="cut">🔥 Сушка (похудение)</option>
+                    <option value="recomp" selected>💪 Рекомпозиция (поддержание)</option>
+                    <option value="bulk">📈 Набор массы</option>
+                </select>
+            </div>
+
+            <div class="cc-field">
+                <label for="cc-health">Гормональные нарушения</label>
+                <select id="cc-health">
+                    <option value="1" selected>✅ Нет / Не знаю</option>
+                    <option value="0.9">⚠️ Гипотиреоз</option>
+                    <option value="0.9">⚠️ Инсулинорезистентность</option>
+                    <option value="0.9">⚠️ Дефициты половых гормонов</option>
+                    <option value="0.9">⚠️ Эндокринные нарушения</option>
+                </select>
+            </div>
+        </div>
+
+        <button type="button" id="cc-calc-btn">✨ Рассчитать КБЖУ ✨</button>
+        <div class="cc-error" id="cc-error">⚠️ Пожалуйста, заполни все поля корректно.</div>
+
+        <div class="cc-result" id="cc-result"></div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
